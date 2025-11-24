@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+jieba
+requests
+deep-translator
+python-multipart
